@@ -34,14 +34,6 @@
       src: url("fonts/commissioner-latin-ext-wght-normal.woff2") format("woff2-variations");
       unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
     }
-    @font-face {
-      font-family: "Commissioner";
-      font-style: normal;
-      font-display: swap;
-      font-weight: 100 900;
-      src: url("fonts/commissioner-greek-wght-normal.woff2") format("woff2-variations");
-      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
-    }
 
     @font-face {
       font-family: "Archivo";
@@ -220,24 +212,6 @@
     }
     .principles p { color: var(--muted); max-width: 44ch; }
 
-    .origin {
-      display: grid;
-      grid-template-columns: minmax(0, auto) minmax(0, var(--measure));
-      gap: 1.5rem clamp(32px, 6vw, 96px);
-      align-items: baseline;
-    }
-    .origin .greek {
-      margin: 0;
-      font-weight: 260;
-      font-size: clamp(2.75rem, 1.8rem + 4vw, 5rem);
-      line-height: 1;
-      letter-spacing: -0.03em;
-      color: var(--navy);
-    }
-    .origin .greek span { display: block; margin-top: 0.6rem; font-size: 0.9375rem; letter-spacing: 0; font-weight: 400; color: var(--muted); }
-    .origin h2 { margin-bottom: 1rem; }
-    .origin p + p { margin-top: 1rem; }
-
     .product {
       position: relative;
       padding: clamp(24px, 4vw, 40px);
@@ -296,7 +270,6 @@
       .grove { order: 2; height: 260px; min-height: 0; margin: 0 calc(var(--gutter) * -1); border-radius: 0; }
       .offer li { grid-template-columns: 1fr; }
       .principles { grid-template-columns: 1fr; }
-      .origin { grid-template-columns: 1fr; }
       .site-footer .wrap { grid-template-columns: 1fr; }
       .product { padding-right: 64px; }
       .product::after { width: 90px; right: -60px; }
@@ -390,15 +363,6 @@
           <h3>A small senior team</h3>
           <p>You talk directly to the people who design and build your system.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="wrap origin" aria-labelledby="origin-title">
-      <p class="greek" lang="el">Λευκώνας<span lang="en">a grove of white poplars</span></p>
-      <div>
-        <h2 id="origin-title">Why Lefkona</h2>
-        <p>Lefkona comes from the Greek <i lang="el">Λευκώνας</i>, a grove of white poplars, built on <i lang="el">λεύκα</i>, the white poplar itself. Its leaves are green on top and silver underneath, so when the wind turns them the whole grove shows both sides.</p>
-        <p>One tree stands alone; a grove grows together, the way a good team does. And that is how we like software to be: clear on the surface and just as clear underneath.</p>
       </div>
     </section>
 

@@ -8,7 +8,7 @@ Static one-page site for Lefkona, hosted on GitHub Pages from this repository (`
 |---|---|
 | `index.html` | The whole page (HTML, CSS and a small script for the poplar-grove animation) |
 | `favicon.svg` | Logo mark D2: amber square, navy "l", diagonal stripes |
-| `fonts/` | Commissioner variable font (Latin, Latin Extended, Greek) for text; Archivo 800 (Latin, Latin Extended) for the wordmark. Both SIL Open Font License, see `fonts/OFL-*.txt` |
+| `fonts/` | Commissioner variable font (Latin, Latin Extended) for text; Archivo 800 (Latin, Latin Extended) for the wordmark. Both SIL Open Font License, see `fonts/OFL-*.txt` |
 | `CNAME` | Custom domain for GitHub Pages (`lefkona.com`) |
 
 Brand palette (logo D v2): navy `#1C1B33`, amber `#FF9E1B`, stripes `#FF9E1B` `#FF6F61` `#F2559A` `#A64AC9` `#5B4BC4`. On light backgrounds the header uses logo D1 (navy label, amber wordmark); the favicon and avatar always use the D2 mark.
