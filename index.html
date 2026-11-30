@@ -184,7 +184,9 @@
     p { margin: 0; }
 
     .apps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 20px; }
+    .apps li { display: flex; }
     .app {
+      flex: 1;
       position: relative; display: block; overflow: hidden;
       padding: 28px 96px 28px 28px;
       border-radius: 14px; background: var(--mist);
@@ -285,6 +287,11 @@
           <a class="app" href="/navspaces">
             <h3>Navspaces</h3>
             <p>Switch macOS Spaces across all your displays with one click, right from the menu bar.</p>
+          </a>
+        </li>
+        <li>
+          <a class="app" href="/octopus">
+            <h3>Octopus</h3>
           </a>
         </li>
       </ul>
