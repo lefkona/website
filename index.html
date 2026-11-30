@@ -203,6 +203,15 @@
     .app h3 { margin: 0 0 0.25rem; font-size: 1.375rem; }
     .app p { margin: 0; max-width: 34ch; }
 
+    .app-icon { width: 72px; height: 72px; margin: -10px 0 6px -10px; }
+    /* Navspaces tile: colours from its app icon */
+    .app--navspaces { background: #1B1916; color: #E9E2CF; }
+    .app--navspaces h3 { color: #E9E2CF; }
+    .app--navspaces p { color: #CFC6B1; }
+    .app--navspaces::after {
+      background: linear-gradient(90deg, #E3A52A 0 20%, #DF6420 20% 40%, #C3352B 40% 60%, #892456 60% 80%, #4A1C42 80% 100%);
+    }
+    .app--navspaces:hover { box-shadow: 0 6px 20px rgba(27,25,22,0.30); }
     .contact .email {
       display: inline-block;
       margin-top: 1.25rem;
@@ -286,7 +295,8 @@
       <h2>Apps</h2>
       <ul class="apps">
         <li>
-          <a class="app" href="/navspaces">
+          <a class="app app--navspaces" href="/navspaces">
+            <img class="app-icon" src="navspaces/images/app-icon.svg" alt="" width="72" height="72">
             <h3>Navspaces</h3>
             <p>Switch macOS Spaces across all your displays with one click, right from the menu bar.</p>
           </a>
