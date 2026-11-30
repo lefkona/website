@@ -115,7 +115,14 @@ code {
   transition: background-color 120ms ease;
 }
 .button:hover { background: #FFB24D; }
-.button[aria-disabled="true"] { background: var(--mist); color: var(--muted); cursor: default; }
+/* Not available yet: a dashed outline, like the app's dashed full-screen tile */
+.button[aria-disabled="true"] {
+  padding: calc(0.8em - 1.5px) calc(1.35em - 1.5px);
+  border: 1.5px dashed #A9A7BA;
+  background: transparent;
+  color: var(--muted);
+  cursor: default;
+}
 .quiet-link { color: var(--muted); text-underline-offset: 4px; font-size: 1rem; }
 .quiet-link:hover { color: var(--navy); text-decoration-color: var(--amber); }
 .note { margin-top: 1rem; font-size: 0.9375rem; color: var(--muted); }
@@ -143,7 +150,7 @@ p { margin: 0; }
   gap: clamp(24px, 4vw, 64px);
   align-items: center;
   padding-top: clamp(24px, 5vw, 56px);
-  padding-bottom: clamp(56px, 8vw, 104px);
+  padding-bottom: clamp(16px, 3vw, 40px);
 }
 .app-icon { width: clamp(72px, 8vw, 104px); margin-bottom: 1rem; }
 .hero h1 {
@@ -175,7 +182,8 @@ p { margin: 0; }
   background: var(--stripes);
   transform: skewX(-30deg);
 }
-.showcase .figure { position: relative; z-index: 1; }
+/* The menu bar picture's captions are grey on transparent: give it a white card */
+.showcase .figure { position: relative; z-index: 1; padding: clamp(12px, 2vw, 20px); border-radius: 12px; background: #FFFFFF; }
 
 section.wrap { padding-top: clamp(56px, 8vw, 104px); }
 
@@ -296,7 +304,8 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
   .toc a { padding-left: 0; border-left: 0; margin-left: 0; }
 }
 @media (max-width: 420px) {
-  .logo svg { width: 124px; }
+  .logo svg { width: 110px; }
+  .nav { gap: 0.25rem 0.75rem; font-size: 0.875rem; }
   .ways > li { padding-right: 64px; }
   .ways > li::after { width: 64px; right: -30px; }
 }
