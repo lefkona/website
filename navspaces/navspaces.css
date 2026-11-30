@@ -93,7 +93,12 @@ code {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding-top: 22px; padding-bottom: 22px;
 }
+.brand { display: flex; align-items: center; gap: 10px; }
 .logo { display: inline-flex; text-decoration: none; }
+/* The app icon next to the logo. Its artwork fills about 80% of its box,
+   so the box is a little taller than the logo and the margin evens it out. */
+.product-mark { display: inline-flex; margin: -5px; border-radius: 12px; }
+.product-mark img { width: 54px; }
 .logo svg { width: 168px; height: auto; }
 .wordmark { font-family: "Archivo", "Commissioner", sans-serif; font-weight: 800; }
 .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem clamp(0.9rem, 2.5vw, 2rem); font-size: 0.9375rem; }
@@ -155,7 +160,6 @@ p { margin: 0; }
 /* The heading is sized to its own column (container units), so "Navspaces"
    always fits on one line; the font is about 5.4 em wide. */
 .hero > div:first-child { container-type: inline-size; }
-.app-icon { width: clamp(72px, 8vw, 104px); margin-bottom: 1rem; }
 .hero h1 {
   margin: 0 0 0.3em -0.03em;
   font-family: "Archivo", "Commissioner", sans-serif;
@@ -310,6 +314,9 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
 }
 @media (max-width: 420px) {
   .logo svg { width: 110px; }
+  .brand { gap: 6px; }
+  .product-mark { margin: -3px; }
+  .product-mark img { width: 36px; }
   .nav { gap: 0.25rem 0.75rem; font-size: 0.875rem; }
   .showcase { padding: 24px 12px; }
   .showcase .figure { padding: 8px; }
