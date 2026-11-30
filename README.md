@@ -39,4 +39,3 @@ Other domains (`lefkona.tech`, `lefka.tech`): redirect them to `https://lefkona.
 
 - Replace the placeholders in the footer (address, registry court, KRS, NIP, share capital), required on a Polish company's website by art. 206 KSH.
 - Set up the `hello@lefkona.com` mailbox, or change the address in `index.html` (3 places).
-- Remove the "Also in the works" section if you don't want to mention the product yet.
