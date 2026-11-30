@@ -183,35 +183,6 @@
     h3 { margin: 0 0 0.35rem; font-size: 1.1875rem; font-weight: 620; line-height: 1.3; color: var(--navy); letter-spacing: -0.01em; }
     p { margin: 0; }
 
-    .offer { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); counter-reset: offer; }
-    .offer li {
-      display: grid;
-      grid-template-columns: minmax(0, 15rem) minmax(0, var(--measure));
-      gap: 0.4rem 3rem;
-      padding: 1.4rem 0;
-      border-top: 1px solid var(--rule);
-    }
-    .offer h3 { margin: 0; display: flex; align-items: baseline; gap: 0.7rem; }
-    .offer h3::before {
-      content: "";
-      flex: none;
-      width: 10px; height: 10px; border-radius: 2px;
-      background: var(--dot, var(--amber));
-      transform: translateY(-1px) skewX(-30deg);
-    }
-    .offer li:nth-child(2) { --dot: var(--coral); }
-    .offer li:nth-child(3) { --dot: var(--pink); }
-    .offer li:nth-child(4) { --dot: var(--violet); }
-    .offer p { color: var(--ink); }
-
-    .principles {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(28px, 4vw, 48px) clamp(32px, 6vw, 96px);
-      max-width: 1000px;
-    }
-    .principles p { color: var(--muted); max-width: 44ch; }
-
     .product {
       position: relative;
       padding: clamp(24px, 4vw, 40px);
@@ -268,14 +239,11 @@
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; align-items: start; }
       .grove { order: 2; height: 260px; min-height: 0; margin: 0 calc(var(--gutter) * -1); border-radius: 0; }
-      .offer li { grid-template-columns: 1fr; }
-      .principles { grid-template-columns: 1fr; }
       .site-footer .wrap { grid-template-columns: 1fr; }
       .product { padding-right: 64px; }
       .product::after { width: 90px; right: -60px; }
     }
     @media (max-width: 420px) {
-      .nav a[href="#approach"] { display: none; }
       .logo svg { width: 124px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -300,8 +268,6 @@
       </svg>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#approach">How we work</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -313,7 +279,6 @@
         <p class="lede">A software house from Poland. We build products for personal knowledge management and personal workflow optimization, helping people capture what they know and get more done with less friction.</p>
         <div class="actions">
           <a class="button" href="mailto:hello@lefkona.com">Email us</a>
-          <a class="quiet-link" href="#services">See what we build</a>
         </div>
       </div>
       <div class="grove" aria-hidden="true">
@@ -321,50 +286,6 @@
         <p class="caption">A grove of white poplars, <i>Populus alba</i></p>
       </div>
     </div>
-
-    <section id="services" class="wrap">
-      <h2>What we build</h2>
-      <ul class="offer">
-        <li>
-          <h3>Custom software</h3>
-          <p>Web and backend applications shaped around how your team actually works, from the first prototype to production.</p>
-        </li>
-        <li>
-          <h3>Data platforms</h3>
-          <p>Pipelines, warehouses and lakehouses that turn scattered data into something you can query and trust.</p>
-        </li>
-        <li>
-          <h3>Applied AI</h3>
-          <p>Assistants, agents and document workflows on models you choose, with your data staying where you decide it stays.</p>
-        </li>
-        <li>
-          <h3>Architecture and advice</h3>
-          <p>Solution architecture, technical due diligence and a second opinion before you commit to a stack.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section id="approach" class="wrap">
-      <h2>How we work</h2>
-      <div class="principles">
-        <div>
-          <h3>Private by default</h3>
-          <p>We design for the least access needed. Your data stays in your infrastructure unless there is a clear reason to move it.</p>
-        </div>
-        <div>
-          <h3>Design before code</h3>
-          <p>Every project starts with a written architecture you can review, question and keep.</p>
-        </div>
-        <div>
-          <h3>Yours from day one</h3>
-          <p>Code, documentation and infrastructure belong to you. No lock-in, no black boxes.</p>
-        </div>
-        <div>
-          <h3>A small senior team</h3>
-          <p>You talk directly to the people who design and build your system.</p>
-        </div>
-      </div>
-    </section>
 
     <!-- Optional: remove this section if you don't want to mention your own product yet. -->
     <section class="wrap">
