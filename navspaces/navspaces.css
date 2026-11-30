@@ -228,6 +228,8 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
   background: var(--stripes);
   transform: skewX(-30deg);
 }
+/* Keep text and buttons above the stripes, which reach further left on narrow cards */
+.ways > li > * { position: relative; z-index: 1; }
 .ways h3 { font-size: 1.375rem; }
 .ways p { max-width: 34ch; }
 .ways .button { margin-top: auto; }
@@ -296,6 +298,7 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; }
+  .showcase { margin: 0 calc(var(--gutter) * -1); border-radius: 0; }
   .features > li { grid-template-columns: 1fr; }
   .principles { grid-template-columns: 1fr; }
   .manual { grid-template-columns: 1fr; }
@@ -306,6 +309,8 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
 @media (max-width: 420px) {
   .logo svg { width: 110px; }
   .nav { gap: 0.25rem 0.75rem; font-size: 0.875rem; }
+  .showcase { padding: 24px 12px; }
+  .showcase .figure { padding: 8px; }
   .ways > li { padding-right: 64px; }
   .ways > li::after { width: 64px; right: -30px; }
 }
