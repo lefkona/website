@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User manual · Navspaces</title>
+  <meta name="description" content="The Navspaces user manual: a five-step quick start with pictures, then everything the app does.">
+  <meta name="theme-color" content="#1C1B33">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Navspaces user manual">
+  <meta property="og:description" content="A five-step quick start with pictures, then everything Navspaces does.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lefkona.com/navspaces/manual/">
+  <link rel="canonical" href="https://lefkona.com/navspaces/manual/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/commissioner-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/navspaces/navspaces.css">
+</head>
+<body>
+  <div class="stripes" aria-hidden="true"></div>
+  <header class="wrap site-header">
+    <a class="logo" href="/" aria-label="Lefkona, home">
+      <!-- Logo D1: navy label, amber wordmark, for light backgrounds -->
+      <svg viewBox="0 0 430 112" aria-hidden="true">
+        <rect width="430" height="112" rx="14" fill="#1C1B33"/>
+        <polygon points="268,112 282,112 347,0 333,0" fill="#FF9E1B"/>
+        <polygon points="284,112 298,112 363,0 349,0" fill="#FF6F61"/>
+        <polygon points="300,112 314,112 379,0 365,0" fill="#F2559A"/>
+        <polygon points="316,112 330,112 395,0 381,0" fill="#A64AC9"/>
+        <polygon points="332,112 346,112 411,0 397,0" fill="#5B4BC4"/>
+        <text class="wordmark" x="28" y="76" fill="#FF9E1B" font-size="54" letter-spacing="0.5">lefkona</text>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Navspaces">
+      <a href="/navspaces/">Overview</a>
+      <a href="/navspaces/manual/" aria-current="page">Manual</a>
+      <a href="https://github.com/lefkona/Navspaces">Source code</a>
+    </nav>
+  </header>
+
+  <!-- Copied from lefkona/Navspaces docs/08-user-manual.md at commit d73f614. Keep the text word for word;
+     update this page when the app's manual changes (see README.md). -->
+  <div class="wrap manual">
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Contents</h2>
+      <ol>
+        <li><a href="#quick-start">Quick start</a></li>
+        <li><a href="#logical-spaces">Logical spaces</a></li>
+        <li><a href="#the-tiles-in-the-menu-bar">The tiles in the menu bar</a></li>
+        <li><a href="#when-the-menu-bar-item-is-hidden">When the menu bar item is hidden</a></li>
+        <li><a href="#switching-space">Switching Space</a></li>
+        <li><a href="#naming-spaces-and-displays">Naming Spaces and displays</a></li>
+        <li><a href="#apps-on-a-space">Apps on a Space</a></li>
+        <li><a href="#moving-a-window-to-another-space-option-control-drag">Moving a window to another Space (Option-Control drag)</a></li>
+        <li><a href="#manage-displays-and-spaces">Manage displays and spaces</a></li>
+        <li><a href="#settings-in-the-preferences-file">Settings in the preferences file</a></li>
+        <li><a href="#help">Help</a></li>
+        <li><a href="#keyboard-and-mouse-shortcuts">Keyboard and mouse shortcuts</a></li>
+        <li><a href="#the-menu">The menu</a></li>
+        <li><a href="#privacy-and-limits">Privacy and limits</a></li>
+      </ol>
+    </nav>
+    <main class="prose">
+      <h1 id="navspaces-user-manual">Navspaces User Manual</h1>
+      <p>Navspaces shows your Spaces (desktops) as small square tiles in the macOS menu bar and switches Space when you click one. Spaces with the same name on different displays form one logical space: one tile, and one click switches every display to it. There is no Dock icon except while one of its windows is open.</p>
+      <h2 id="quick-start">Quick start</h2>
+      <p>Five steps, about two minutes. This is what Navspaces adds to your menu bar: one tile per logical space, the one you're on in orange.</p>
+      <figure class="figure"><img src="/navspaces/images/quick-start-menu-bar.svg" width="520" height="62" alt="The Navspaces tiles in the menu bar: tiles 1, 2 and 3 for the logical spaces, tile 1 orange, then a dashed FS tile for a full-screen app" loading="lazy"></figure>
+      <ol>
+        <li><strong>Turn on the desktop shortcuts.</strong> System Settings › Keyboard › Keyboard Shortcuts › Mission Control: tick "Switch to Desktop 1", "Switch to Desktop 2" and so on, one for each desktop. Navspaces switches by pressing these for you.
+          <figure class="figure"><img src="/navspaces/images/quick-start-shortcuts.svg" width="520" height="128" alt="Mission Control shortcuts with Switch to Desktop 1, 2 and 3 ticked, keys Control-1, Control-2 and Control-3" loading="lazy"></figure>
+        </li>
+        <li><strong>Click a tile and allow Accessibility.</strong> The first click asks for it: switch Navspaces on in System Settings › Privacy &amp; Security › Accessibility, then click the tile again. It's used only to press the Switch to Desktop shortcuts.
+          <figure class="figure"><img src="/navspaces/images/quick-start-accessibility.svg" width="520" height="92" alt="Navspaces switched on in Privacy &amp; Security, Accessibility" loading="lazy"></figure>
+        </li>
+        <li><strong>Name your Spaces.</strong> Right-click the tiles › Manage displays and spaces, then double-click a column heading or a Space. Give the Spaces that belong together the same name on every display, for example Home, Music and Tech: each name becomes one logical space with one tile.
+          <figure class="figure"><img src="/navspaces/images/quick-start-names.svg" width="520" height="154" alt="Manage displays and spaces: columns Home, Music and Tech, a row for each display, and Not assigned where a display has no Tech" loading="lazy"></figure>
+        </li>
+        <li><strong>Click a tile to switch.</strong> Every display switches to its Space in that logical space. Option-click switches only the display whose menu bar you clicked.
+          <figure class="figure"><img src="/navspaces/images/quick-start-click.svg" width="520" height="124" alt="A click on tile 2 switches the built-in display and the studio display to Music" loading="lazy"></figure>
+        </li>
+        <li><strong>Rest on a tile to see its apps.</strong> A column opens under it with every app that has a window there. Move into the column and click an app to go to it.
+          <figure class="figure"><img src="/navspaces/images/quick-start-hover.svg" width="520" height="168" alt="The apps column under tile 1: Home, with Mail, Notes and Music" loading="lazy"></figure>
+        </li>
+      </ol>
+      <ul>
+        <li><strong>Check the setup.</strong> Right-click the tiles › Setup check… shows what's on and what's missing. An amber <strong>!</strong> after the tiles means something needs attention; click it.</li>
+        <li><strong>Keep it in view.</strong> Hold Command and drag the tiles towards the clock. macOS hides the menu bar items furthest from the clock first when they don't fit (for example beside the notch), and Navspaces remembers where you put it.</li>
+      </ul>
+      <h2 id="logical-spaces">Logical spaces</h2>
+      <ul>
+        <li><strong>Same name, same logical space.</strong> A display's Space named Home and another display's Space named Home are one logical space, Home. Upper and lower case don't matter.</li>
+        <li><strong>Numbered 1, 2, 3…</strong> in the order the names first appear: the main display's Spaces from left to right in Mission Control, then names that only other displays have.</li>
+        <li><strong>A display without that Space</strong> simply isn't switched. Manage displays and spaces shows it as "Not assigned".</li>
+        <li><strong>A Space you haven't named</strong> ("Desktop N") is a logical space of its own, so it switches only its own display.</li>
+        <li><strong>Two Spaces with the same name on one display:</strong> the second one gets its own logical space.</li>
+        <li><strong>Renaming a Space moves it</strong> to the logical space with the new name.</li>
+        <li><strong>Letters instead of numbers:</strong> in Manage displays and spaces, type up to 2 characters in a logical space's Tile displayed field, for example H for Home. Its tile then shows H instead of 1; the numbering itself doesn't change. Leave the field empty to show the number again.</li>
+        <li><strong>The letter belongs to the name:</strong> renaming the logical space takes its letter along (unless the new name has one already). A Space renamed into another logical space shows that one's letter.</li>
+      </ul>
+      <h2 id="the-tiles-in-the-menu-bar">The tiles in the menu bar</h2>
+      <figure class="figure"><img src="/navspaces/images/tile-legend.svg" width="520" height="72" alt="The six looks of a tile: strong orange on this display, pale orange on another display, plain when not shown, dashed for a full-screen app, a red ring when a switch failed, and the amber ! when the setup needs fixing" loading="lazy"></figure>
+      <ul>
+        <li><strong>One tile per logical space,</strong> showing its number, or the letter you chose for it (Tile displayed). After them come full-screen apps' Spaces (dashed border, "FS").</li>
+        <li><strong>Strong orange:</strong> the display you're working on (the one with the keyboard focus) shows this logical space. After a plain click, every display shows the same number, so that number is strong.</li>
+        <li><strong>Pale orange:</strong> another display shows this logical space, but the display you're working on doesn't, for example after an Option-click, or when a display has no Space for the number you clicked. Click into a window on another display and the colours change to that display's view.</li>
+        <li><strong>One picture for every menu bar:</strong> macOS shows the same Navspaces item on every display's menu bar, so all menu bars show the colours of the display you're working on. Manage displays and spaces shows which Space each display is actually showing.</li>
+        <li><strong>Names:</strong> point at a tile to see its name (in the apps column when Show apps on hover is on, otherwise as a tooltip).</li>
+        <li><strong>First Space of a display:</strong> the built-in display shows its first Space; external displays don't. To change that, see Settings in the preferences file.</li>
+        <li><strong>Unplugged displays:</strong> macOS moves an unplugged display's Spaces onto a connected display. Navspaces keeps them in their logical spaces, so they get no tiles of their own: rest on a tile to see their apps under the unplugged display's (faded) name. A click switches only connected displays, each to its own Space; the unplugged display's Space stays where macOS put it. A name only an unplugged display has keeps its own tile, which shows that Space where it is now.</li>
+        <li><strong>Plugging in or unplugging a display:</strong> about a second later Navspaces redraws all tiles from scratch, as if it had been restarted.</li>
+        <li><strong>The menu:</strong> right-click (or Control-click) the tiles, or click in the gap between two groups.</li>
+      </ul>
+      <h2 id="when-the-menu-bar-item-is-hidden">When the menu bar item is hidden</h2>
+      <p>macOS decides which menu bar items are shown. It hides items that don't fit, hides the whole menu bar over full-screen apps or when it's set to hide automatically, and lets you switch items off in System Settings › Menu Bar.</p>
+      <ul>
+        <li><strong>Floating bar:</strong> whenever macOS isn't showing the tiles for more than a second, a small floating bar with the same tiles appears at the top centre of the main display. It works the same way, and disappears as soon as the menu bar item is back.</li>
+        <li>Turn it off in Manage displays and spaces › Advanced › Floating bar when the menu bar item is hidden.</li>
+      </ul>
+      <h2 id="switching-space">Switching Space</h2>
+      <ul>
+        <li><strong>Click a tile</strong> to switch every display to its Space in that logical space. It doesn't matter which display's menu bar you click. The displays switch one after another; the display you clicked on goes last, so you stay where you are.</li>
+        <li><strong>Option-click a tile</strong> to switch only the display whose menu bar you clicked. If that display has no Space in that logical space, a short message says so.</li>
+        <li>The switch happens when you let go of the button, within half a second and without moving. <strong>Press and hold</strong> doesn't switch.</li>
+        <li>If a switch fails, the tile gets a red ring and a short message under the tiles names the display and says how to fix it. The other displays still switch.</li>
+      </ul>
+      <h2 id="naming-spaces-and-displays">Naming Spaces and displays</h2>
+      <p>Renaming happens only in Manage displays and spaces; the menu bar's menu has no Rename.</p>
+      <ul>
+        <li><strong>Rename a logical space:</strong> double-click (or right-click) its column heading in Manage displays and spaces. Every display's Space in it gets the new name. Up to 24 characters. Leave it empty to give each Space its default name ("Desktop N") back.</li>
+        <li><strong>Rename one Space:</strong> double-click it in Manage displays and spaces. It then belongs to the logical space with that name.</li>
+        <li><strong>Rename a display:</strong> in Manage displays and spaces, double-click its name or right-click it › Rename display…. Right-click › Reset to default name undoes it.</li>
+      </ul>
+      <h2 id="apps-on-a-space">Apps on a Space</h2>
+      <ul>
+        <li><strong>Rest the pointer on a tile</strong> for about a third of a second: a column opens under it with the name and every app that has a window there, frontmost first. A long list scrolls. For a logical space on several displays, the apps are listed under each display's name; an unplugged display's name is faded.</li>
+        <li><strong>Display tiles:</strong> when the logical space has a Space of an unplugged display, tiles under its name, one per line, show every display with a Space in it, the unplugged one's name faded. Click one to go to that display's Space; the one on screen now is orange.</li>
+        <li><strong>Move into the column</strong> and it stays open. Each app glows under the pointer.</li>
+        <li><strong>Click an app</strong> to switch there and bring the app to the front, as clicking it in the Dock would. An app under an unplugged display's name takes you to that display's Space, on the display macOS moved it to.</li>
+        <li>Turn it off in Manage displays and spaces › Advanced › Show apps on hover. Navspaces reads only which apps have windows where, never window titles or contents.</li>
+      </ul>
+      <h2 id="moving-a-window-to-another-space-option-control-drag">Moving a window to another Space (Option-Control drag)</h2>
+      <ul>
+        <li>Turn it on once: Manage displays and spaces › Advanced › Option-Control-drag windows to Spaces.</li>
+        <li><strong>Grab a window</strong> by its title bar first, then hold Option and Control, and drag the pointer onto a tile in the menu bar (or on the floating bar). Grab first: Control-clicking a title bar is a right-click.</li>
+        <li>The tile gets a thick ring; when it has had it for a moment, the display you're dragging on switches to its Space in that logical space, and macOS carries the window along. Then let go.</li>
+        <li>Only that display switches. A tile whose logical space has no Space on that display doesn't react.</li>
+        <li>Navspaces never moves windows itself; you hold the window and it presses the desktop shortcut.</li>
+      </ul>
+      <h2 id="manage-displays-and-spaces">Manage displays and spaces</h2>
+      <p>The menu › Manage displays and spaces opens a normal window you can close, minimise and resize. It opens in front of all other windows, ready to use. Like the manual window, it shows on every desktop, so it stays with you when you switch Space.</p>
+      <ul>
+        <li><strong>A grid of the connected displays:</strong> one column per logical space and one row per display, in macOS's display order. Each column's heading has three rows: Tile number, Tile name and Tile displayed. Each cell is that display's Space, or "Not assigned" with the display's name when it has none. A Space is strong orange when it's the one on screen (in the disconnected displays' bars too), pale when another Space of its logical space is; the headings follow the display you're working on.</li>
+        <li><strong>Click a column heading</strong> to switch every display; <strong>click a Space</strong> to switch only its display. <strong>Rest on either</strong> to see the apps, the same as in the menu bar. After a switch the window comes back in front of other windows and keeps the focus.</li>
+        <li><strong>Double-click a heading</strong> to rename the logical space on every display; <strong>double-click a Space</strong> to rename just that one.</li>
+        <li><strong>Tile displayed:</strong> type up to 2 characters (letters, digits or an emoji) to show on the menu bar tile instead of the number. Enter or Tab saves it, and so does clicking elsewhere or leaving the window; Tab moves on to the next column. An empty field shows the number, greyed.</li>
+        <li><strong>Drag a Space onto "Not assigned"</strong> in its own row: it gets that column's name and moves into that column.</li>
+        <li><strong>Disconnected displays</strong> follow, each as a bar with a dashed border. Drag one of their Spaces onto the row of the display macOS moved it to (that row lights up): it then belongs to that display. Windows and Spaces don't move; macOS doesn't let apps move a Space to another display.</li>
+        <li><strong>Forget:</strong> drops an unplugged display you won't use again. Its Spaces join the displays they're on.</li>
+        <li><strong>Undo and redo:</strong> Command-Z undoes a rename, Tile displayed change, drag or Forget; Shift-Command-Z redoes it, while the window is open.</li>
+        <li><strong>Advanced,</strong> at the bottom: tick boxes for Floating bar when the menu bar item is hidden, Show apps on hover, Option-Control-drag windows to Spaces and Launch at login. A change takes effect at once.</li>
+        <li>A desktop shown dimmed as "–" was deleted by macOS when the display was unplugged (macOS removes an unplugged display's first desktop).</li>
+      </ul>
+      <h2 id="settings-in-the-preferences-file">Settings in the preferences file</h2>
+      <p>Whether a display's first Space is shown is set in Navspaces' preferences file, not in a window. Type these in Terminal; Navspaces picks the change up on its next refresh (or the menu › Refresh now).</p>
+      <ul>
+        <li><strong>Show external displays' first Space:</strong> <code>defaults write io.github.lefkona.Navspaces firstSpaceExternal -bool true</code></li>
+        <li><strong>Hide the built-in display's first Space:</strong> <code>defaults write io.github.lefkona.Navspaces firstSpaceBuiltIn -bool false</code></li>
+        <li><strong>Back to the defaults:</strong> <code>defaults delete io.github.lefkona.Navspaces firstSpaceExternal</code> (and the same with firstSpaceBuiltIn).</li>
+        <li>A Mac without a built-in display (or with its lid closed) has only external displays, so by default no first Space is shown. A hidden first Space is still there: its Switch to Desktop shortcut and Mission Control still reach it.</li>
+      </ul>
+      <h2 id="help">Help</h2>
+      <ul>
+        <li><strong>Help › Current release</strong> shows the version you're running and what's in it.</li>
+        <li><strong>Help › User manual</strong> opens this manual.</li>
+      </ul>
+      <h2 id="keyboard-and-mouse-shortcuts">Keyboard and mouse shortcuts</h2>
+      <ul>
+        <li><strong>Click a tile:</strong> switch every display to that logical space.</li>
+        <li><strong>Option-click a tile:</strong> switch only the display whose menu bar you clicked.</li>
+        <li><strong>Right-click or Control-click the tiles:</strong> the menu.</li>
+        <li><strong>Command-drag the tiles:</strong> move them along the menu bar.</li>
+        <li><strong>Double-click a heading, Space or display name in Manage displays and spaces:</strong> rename it.</li>
+        <li><strong>Grab a window, then hold Option and Control and drag it onto a tile:</strong> move it to that Space (when turned on).</li>
+        <li><strong>Command-Z / Shift-Command-Z:</strong> undo / redo in Manage displays and spaces.</li>
+        <li><strong>Command-W / Command-M:</strong> close / minimise the Manage and manual windows.</li>
+        <li><strong>Command-Q</strong> (in the menu): quit Navspaces.</li>
+        <li><strong>Control-1, Control-2 …</strong> (macOS's own Switch to Desktop shortcuts) keep working as usual.</li>
+      </ul>
+      <h2 id="the-menu">The menu</h2>
+      <ul>
+        <li><strong>Manage displays and spaces</strong> first, on its own (renaming, and the on/off settings in its Advanced section).</li>
+        <li>Below a line: <strong>Setup check…</strong>, <strong>Refresh now</strong> and <strong>Help</strong>; then <strong>Quit Navspaces</strong>.</li>
+      </ul>
+      <h2 id="privacy-and-limits">Privacy and limits</h2>
+      <ul>
+        <li>No network access, no scripts, no other permissions than Accessibility. Navspaces writes only its own preferences.</li>
+        <li>Desktops 1 to 16 switch with one shortcut. macOS has no shortcut beyond 16, so those desktops, like a full-screen app's Space, are reached step by step, and only on the display under the pointer.</li>
+        <li>macOS has no shortcut that switches all displays at once, so a logical space is switched one display after another.</li>
+        <li>macOS alone decides whether the menu bar item fits; when it doesn't, the floating bar stands in.</li>
+        <li>The name of a display's first desktop follows the display, since macOS gives that desktop no lasting id.</li>
+      </ul>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="stripes" aria-hidden="true"></div>
+    <div class="wrap">
+      <div><strong>Navspaces</strong> is open source under the MIT License.<br>© 2026 Kamil Ośródka</div>
+      <div><a href="/">lefkona.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
