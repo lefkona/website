@@ -152,15 +152,17 @@ p { margin: 0; }
   padding-top: clamp(24px, 5vw, 56px);
   padding-bottom: clamp(16px, 3vw, 40px);
 }
+/* The heading is sized to its own column (container units), so "Navspaces"
+   always fits on one line; the font is about 5.4 em wide. */
+.hero > div:first-child { container-type: inline-size; }
 .app-icon { width: clamp(72px, 8vw, 104px); margin-bottom: 1rem; }
 .hero h1 {
   margin: 0 0 0.3em -0.03em;
   font-family: "Archivo", "Commissioner", sans-serif;
   font-weight: 800;
-  font-size: clamp(3rem, 7vw, 6rem);
+  font-size: clamp(2.5rem, 17cqi, 6rem);
   line-height: 0.95;
   letter-spacing: -0.02em;
-  overflow-wrap: anywhere;
 }
 .hero .lede {
   margin: 0 0 2rem;
