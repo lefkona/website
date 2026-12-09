@@ -278,7 +278,7 @@ section.wrap { padding-top: clamp(56px, 8vw, 104px); }
 }
 .prose h1 + p { font-size: 1.125em; }
 .prose p, .prose li { overflow-wrap: break-word; }
-.prose p + p, .prose p + ol, .prose p + ul, .prose ol + ul { margin-top: 1rem; }
+.prose p + p, .prose p + ol, .prose p + ul, .prose ol + ul, .prose ol + p, .prose ul + p { margin-top: 1rem; }
 .prose ul, .prose ol { margin: 0; padding-left: 1.4rem; }
 .prose li + li { margin-top: 0.55rem; }
 .prose li::marker { color: var(--muted); }
